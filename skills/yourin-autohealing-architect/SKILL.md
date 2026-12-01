@@ -39,7 +39,7 @@ description: |
 
 ## 2. Core Auto-Healing, Zero AI-Noise & Verification Principles
 - **Zero-Tolerance Engineering Rules:**
-  - ห้ามกลืน Error เงียบๆ (`except: pass`, `catch {}` ว่างเปล่า), ห้ามสร้างไฟล์เกิน `500` บรรทัด, ห้ามมี AST Body-Hash Clones, และไร้อิโมจิ 100%
+  - ห้ามกลืน Error เงียบๆ (`except: pass`, `catch {}` ว่างเปล่า), ห้ามมี AST Body-Hash Clones, และไร้อิโมจิ 100%
   - **Zero AI-Noise & Anti-Prompt-Echoing:** ห้ามนำคำสั่ง/เมตาสเปกของผู้ใช้ (เช่น `1920x1080`, `16:9`, `Zero-Bug`, `Production-Grade`) ไปใส่ใน UI, OpenAPI, หน้าเปิดวิดีโอ หรือบทพูด; ปิดวิดเจ็ต AI ของไลบรารีภายนอกเสมอ (เช่น Scalar `{"agent":{"disabled":true},"showDeveloperTools":"never"}`); และไม่ฝังซับไตเติลลงวิดีโอสาธิตเว็บเว้นแต่ผู้ใช้สั่ง
   - **UX & Navigation Discipline:** ห้ามสร้างแถบแท็บที่มีแท็บเดียวหรือยัดหน้าคู่มือเป็นปุ่ม Toggle ให้แยกแท็บตามสิทธิ์จริงและแยกลิงก์ภายนอกหลังเส้นคั่น; ช่องเวลาใช้ตัวเลือกจำกัดขอบเขต (`<select>` + ไทม์ไลน์) แทนช่องพิมพ์อิสระ; และตรวจ `:hover` contrast + `auth.hydrate()` deduplication
   - ห้ามทึกทักว่าผ่านจากแค่ HTTP 200 หรือขนาดไฟล์ `> 0` — ต้องตรวจเนื้อหาจริงเชิงประจักษ์เสมอ (รวมถึงเปิดดูเฟรม PNG จาก MP4 เพื่อยืนยัน `0` กล่องสี่เหลี่ยมฟอนต์ `□`)
